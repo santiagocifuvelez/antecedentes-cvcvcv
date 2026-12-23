@@ -27,7 +27,7 @@ Estos viven en el páramo, el subpáramo y los ecosistemas de los bosques altos 
 
 Un centímetro por año es un sintetizador modular alojado en el cuerpo de tres frailejones de cerámica. Cada uno cumple una función distinta dentro de un mismo recorrido de la señal: 
 
-- Frailejón 1: contiene el reloj, el corazón del sinte que marca el pulso.     
+- Frailejón 1: contiene el relo(j), el corazón del sinte que marca el pulso.     
 - Frailejón 2: contiene el secuenciador, que decide el orden de salida de las señales eléctricas, y el oscilador, que produce el sonido y permite manipular sus tonos.   
 - Frailejón 3: alberga el mezclador, que combina las salidas del oscilador para que suenen como una sola composición, y el parlante, que las hace audibles.
 
