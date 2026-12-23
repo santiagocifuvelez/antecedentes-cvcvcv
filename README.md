@@ -23,7 +23,7 @@ Estos viven en el páramo, el subpáramo y los ecosistemas de los bosques altos 
 
 **3. Colaboración y fragilidad.** Los frailejones facilitan la vida de otras plantas y que ese sistema es delicado, igual que la cerámica y la electrónica.
 
-**4. La obra; La modularidad del páramo**.
+**4. La obra; Un centímetro por año.**.
 
 Un centímetro por año es un sintetizador modular alojado en el cuerpo de tres frailejones de cerámica. Cada uno cumple una función distinta dentro de un mismo recorrido de la señal: 
 
