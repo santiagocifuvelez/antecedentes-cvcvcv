@@ -9,7 +9,7 @@ Cerámica y Vasijas.
 De la mano del invaluable profesore https://github.com/montoyamoraga.  
 Proyecto de título: https://github.com/montoyamoraga/2026-2-anteproyecto-santiagocifuvelez  y https://github.com/piruetasxyz/secu-manos-8-pasos   
 
-**Título de la obra:** La modularidad del páramo 
+**Título de la obra:** Un centímetro por año. 
 
 **Estructura:**
 
@@ -25,7 +25,7 @@ Estos viven en el páramo, el subpáramo y los ecosistemas de los bosques altos 
 
 **4. La obra; La modularidad del páramo**.
 
-La modularidad del páramo es un sintetizador modular alojado en el cuerpo de tres frailejones de cerámica. Cada uno cumple una función distinta dentro de un mismo recorrido de la señal: 
+Un centímetro por año es un sintetizador modular alojado en el cuerpo de tres frailejones de cerámica. Cada uno cumple una función distinta dentro de un mismo recorrido de la señal: 
 
 - Frailejón 1: contiene el reloj, el corazón del sinte que marca el pulso.     
 - Frailejón 2: contiene el secuenciador, que decide el orden de salida de las señales eléctricas, y el oscilador, que produce el sonido y permite manipular sus tonos.   
@@ -41,4 +41,4 @@ Y es aquí donde esta obra permite por su naturalidad debatir porque es arte y a
 
 **5. Cierre.** Qué aporta CVCVCV (computadora y visión, control y voltaje, cerámica y vasijas) y qué pregunta deja abierta.
 
-La modularidad del páramo como antecedente tangible de la integralidad de diversas disciplinas y oficios como lo es el diseño, la electrónica y la cerámica, demuestra…
+Un centímetro por año como antecedente tangible de la integralidad de diversas disciplinas y oficios como lo es el diseño, la electrónica y la cerámica, demuestra…
